@@ -39,3 +39,13 @@ This workbook is an estimation tool. Quantities and costs depend on project inpu
 
 ## Author
 Civil Engineering | Excel-Based Estimation | Data Analysis Portfolio
+## Project Screenshots
+
+### Executive Dashboard
+![Executive Dashboard](screenshots/Executive%20dashboard.png)
+
+### Master Inputs & Centralized Rates
+![Master Inputs and Rates](screenshots/Master%20Inputs%20and%20rates.png)
+
+### BOQ & Cost Summary
+![BOQ and Cost Summary](screenshots/BOQ%20%26%20Cost%20Summary.png)
